@@ -1,0 +1,7837 @@
+[
+ {
+  "id": "ext-1",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Proyecto",
+  "idioma": "inglés",
+  "nombre": "MHGURecomp",
+  "url": "https://github.com/morerokk/MHGURecomp",
+  "autor": "morerokk",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Port nativo para PC de MHGU por recompilación estática, compatible con mods de romfs, exefs, Forge y módulos de código.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/morerokk/MHGURecomp",
+    "med": "https://opengraph.githubassets.com/1/morerokk/MHGURecomp"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "creadores.md"
+ },
+ {
+  "id": "ext-2",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Creador",
+  "idioma": "inglés",
+  "nombre": "morerokk (perfil)",
+  "url": "https://github.com/morerokk",
+  "autor": "morerokk",
+  "autor_url": "",
+  "categoria": "Creador",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Autor de MHGURecomp y de Rise Chargeblade for Alchemy Style (este último en GameBanana).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "creadores.md"
+ },
+ {
+  "id": "ext-3",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Colección",
+  "idioma": "inglés",
+  "nombre": "MHGURecomp-Mods",
+  "url": "https://github.com/Oddity-git/MHGURecomp-Mods",
+  "autor": "Oddity-git",
+  "autor_url": "",
+  "categoria": "Colección",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Lista curada de mods y trucos probados en MHGURecomp, con enlaces a GitHub y GameBanana.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Oddity-git/MHGURecomp-Mods",
+    "med": "https://opengraph.githubassets.com/1/Oddity-git/MHGURecomp-Mods"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "creadores.md"
+ },
+ {
+  "id": "ext-4",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "inglés",
+  "nombre": "MHGU Definitive Edition",
+  "url": "https://github.com/Scrimas/MHGU-Definitive-Edition",
+  "autor": "Scrimas",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1793250000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Añade monstruos de MH4U con misiones, equipo y arenas a MHGU en emulador; Magnet Spike en desarrollo.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Scrimas/MHGU-Definitive-Edition",
+    "med": "https://opengraph.githubassets.com/1/Scrimas/MHGU-Definitive-Edition"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "creadores.md"
+ },
+ {
+  "id": "ext-5",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "inglés",
+  "nombre": "MHGU Definitive Edition Packages",
+  "url": "https://github.com/Scrimas/MHGU-Definitive-Edition-Packages/releases/latest",
+  "autor": "Scrimas",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Paquetes descargables de Definitive Edition para el instalador.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "creadores.md"
+ },
+ {
+  "id": "ext-6",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "inglés",
+  "nombre": "MHGURecomp Magnet Spike (alpha.1)",
+  "url": "https://github.com/403JT/MHGURecomp-Magnet-Spike/releases/tag/v0.1.0-alpha.1",
+  "autor": "403JT",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1795323600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Primera alpha pública del arma Magnet Spike de Frontier para MHGURecomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "creadores.md"
+ },
+ {
+  "id": "ext-7",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "inglés",
+  "nombre": "MHGURecomp Magnet Spike (Beta 7.5)",
+  "url": "https://github.com/403JT/MHGURecomp-Magnet-Spike/releases/tag/Magnet-Spike-v0.2.3-beta.7",
+  "autor": "403JT",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Beta pública más reciente de Magnet Spike; paridad con Frontier aún en curso.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "creadores.md"
+ },
+ {
+  "id": "ext-8",
+  "tipo": "Externo",
+  "fuente": "YouTube",
+  "subtipo": "Creador",
+  "idioma": "inglés",
+  "nombre": "Tráiler Magnet Spike",
+  "url": "https://youtu.be/p3nbBdvC3DU",
+  "autor": "403JT",
+  "autor_url": "",
+  "categoria": "Creador",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Tráiler del mod Magnet Spike enlazado desde el repositorio de GitHub.",
+  "texto": "",
+  "tags": [
+   "YouTube",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "creadores.md"
+ },
+ {
+  "id": "ext-9",
+  "tipo": "Externo",
+  "fuente": "Discord",
+  "subtipo": "Proyecto",
+  "idioma": "inglés",
+  "nombre": "Discord Magnet Spike",
+  "url": "https://discord.gg/XRjyKzkPsX",
+  "autor": "403JT",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Servidor público para errores y sugerencias del mod Magnet Spike.",
+  "texto": "",
+  "tags": [
+   "Discord",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "creadores.md"
+ },
+ {
+  "id": "ext-10",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Creador",
+  "idioma": "inglés",
+  "nombre": "403JT (perfil)",
+  "url": "https://github.com/403JT",
+  "autor": "403JT (Jack Taylor)",
+  "autor_url": "",
+  "categoria": "Creador",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Perfil del autor del port de Magnet Spike para Recomp; posible alias \"Irinull\", sin confirmar.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "creadores.md"
+ },
+ {
+  "id": "ext-11",
+  "tipo": "Externo",
+  "fuente": "GitHub Wiki",
+  "subtipo": "Tutorial",
+  "idioma": "inglés",
+  "nombre": "MHGU-Modding Wiki",
+  "url": "https://github.com/RTHKKona/MHGU-Modding/wiki",
+  "autor": "RTHKKona / Handburger",
+  "autor_url": "",
+  "categoria": "Tutorial",
+  "creado": null,
+  "modificado": 1749272400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Wiki de 49 páginas sobre herramientas, formatos, IDs, cheats y modding de MHGU.",
+  "texto": "",
+  "tags": [
+   "GitHub Wiki",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-12",
+  "tipo": "Externo",
+  "fuente": "GitHub Wiki",
+  "subtipo": "Colección",
+  "idioma": "inglés",
+  "nombre": "Cheat Codes (wiki MHGU-Modding)",
+  "url": "https://github.com/RTHKKona/MHGU-Modding/wiki/Cheat-Codes",
+  "autor": "RTHKKona / comunidad",
+  "autor_url": "",
+  "categoria": "Colección",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Colección de códigos de cheat para MHGU usada por MHGURecomp y emuladores.",
+  "texto": "",
+  "tags": [
+   "GitHub Wiki",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-13",
+  "tipo": "Externo",
+  "fuente": "Discord",
+  "subtipo": "Comunidad",
+  "idioma": "inglés",
+  "nombre": "MHGU Mod Community / MHGU Modding Scene",
+  "url": "https://discord.gg/mdNPWfKBXf",
+  "autor": "comunidad",
+  "autor_url": "",
+  "categoria": "Comunidad",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Discord público principal de la escena de mods de MHGU, enlazado por el port y por la wiki.",
+  "texto": "",
+  "tags": [
+   "Discord",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-14",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "inglés",
+  "nombre": "Forge",
+  "url": "https://github.com/Fexty12573/forge",
+  "autor": "Fexty12573",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Framework de plugins nativos (.nro) en el que se basan la mayoría de mods modernos de MHGU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Fexty12573/forge",
+    "med": "https://opengraph.githubassets.com/1/Fexty12573/forge"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-15",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Colección",
+  "idioma": "inglés",
+  "nombre": "purplefin-mhgu-mods",
+  "url": "https://github.com/PurplefinNeptuna/purplefin-mhgu-mods",
+  "autor": "PurplefinNeptuna",
+  "autor_url": "",
+  "categoria": "Colección",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Monorepo de plugins Forge (Damage Numbers, Lock-on Target, WishFinder, etc.) para Eden/Ryujinx/Recomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/PurplefinNeptuna/purplefin-mhgu-mods",
+    "med": "https://opengraph.githubassets.com/1/PurplefinNeptuna/purplefin-mhgu-mods"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-16",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "inglés",
+  "nombre": "MHGU HD Project",
+  "url": "https://github.com/Monkbreh/MHGU-HD-Project",
+  "autor": "Monkbreh",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Pack de texturas reescaladas con ESRGAN para la UI, armas, armaduras y NPCs.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Monkbreh/MHGU-HD-Project",
+    "med": "https://opengraph.githubassets.com/1/Monkbreh/MHGU-HD-Project"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-17",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "inglés",
+  "nombre": "MHGU Rebalanced Mod",
+  "url": "https://github.com/Potobc/MHGU-Rebalanced-Mod",
+  "autor": "Potobc",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Rebalanceo que mejora los estilos y armas más débiles.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Potobc/MHGU-Rebalanced-Mod",
+    "med": "https://opengraph.githubassets.com/1/Potobc/MHGU-Rebalanced-Mod"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-18",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "inglés",
+  "nombre": "Armor Fusion",
+  "url": "https://github.com/Rikiar73574/mhgu-armor-fusion/releases/tag/v0.1.0",
+  "autor": "Rikiar73574",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Plugin Forge de fusión/transfiguración de armaduras (v0.1.0).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-19",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "inglés",
+  "nombre": "MHGU Utility",
+  "url": "https://github.com/Rikiar73574/mhgu-utility/releases/latest",
+  "autor": "Rikiar73574",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Plugin Forge de utilidades para MHGU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-20",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "inglés",
+  "nombre": "MHGU DPS Meter",
+  "url": "https://github.com/sadgnk169/MHGU-DPS-Meter",
+  "autor": "sadgnk169",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Medidor de DPS como plugin Forge.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/sadgnk169/MHGU-DPS-Meter",
+    "med": "https://opengraph.githubassets.com/1/sadgnk169/MHGU-DPS-Meter"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-21",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "inglés",
+  "nombre": "MHGURecomp Magnet Spike",
+  "url": "https://github.com/403JT/MHGURecomp-Magnet-Spike",
+  "autor": "403JT",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Mod de arma Magnet Spike probado con MHGURecomp 0.18.0.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/403JT/MHGURecomp-Magnet-Spike",
+    "med": "https://opengraph.githubassets.com/1/403JT/MHGURecomp-Magnet-Spike"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-22",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "inglés",
+  "nombre": "MHGUswitchSaveEditorFrRw6",
+  "url": "https://github.com/R0NEwesker60/MHGUswitchSaveEditorFrRw6",
+  "autor": "R0NEwesker60",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Editor de partidas guardadas de MHGU de Switch.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/R0NEwesker60/MHGUswitchSaveEditorFrRw6",
+    "med": "https://opengraph.githubassets.com/1/R0NEwesker60/MHGUswitchSaveEditorFrRw6"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-23",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "inglés",
+  "nombre": "Monster HP Overlay for MHGU Recomp",
+  "url": "https://github.com/SeregiosHunter/Monster-HP-Overlay-for-MHGU-Recomp",
+  "autor": "SeregiosHunter",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Overlay externo con la vida de los monstruos para MHGURecomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "inglés"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/SeregiosHunter/Monster-HP-Overlay-for-MHGU-Recomp",
+    "med": "https://opengraph.githubassets.com/1/SeregiosHunter/Monster-HP-Overlay-for-MHGU-Recomp"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-24",
+  "tipo": "Externo",
+  "fuente": "GBAtemp",
+  "subtipo": "Parche",
+  "idioma": "inglés",
+  "nombre": "Monster Hunter Generations Ultimate 60 FPS Hack",
+  "url": "https://gbatemp.net/threads/monster-hunter-generations-ultimate-60-fps-hack.553053/",
+  "autor": "masagrator",
+  "autor_url": "",
+  "categoria": "Parche",
+  "creado": null,
+  "modificado": 1580187600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Cheat de 60 FPS para 1.4.0 (Oeste) y 1.5.0 (MHXX JPN), con parche IPS de modo portátil en el hilo.",
+  "texto": "",
+  "tags": [
+   "GBAtemp",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-25",
+  "tipo": "Externo",
+  "fuente": "GameBrew",
+  "subtipo": "Parche",
+  "idioma": "inglés",
+  "nombre": "MHGU 60 FPS Hack (ficha)",
+  "url": "https://gamebrew.org/wiki/Monster_Hunter_Generations_Ultimate_60_FPS_Hack_Switch",
+  "autor": "masagrator",
+  "autor_url": "",
+  "categoria": "Parche",
+  "creado": null,
+  "modificado": 1580187600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Ficha del hack de 60 FPS con instrucciones para EdiZon/Checkpoint.",
+  "texto": "",
+  "tags": [
+   "GameBrew",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-26",
+  "tipo": "Externo",
+  "fuente": "GameBrew",
+  "subtipo": "Mod",
+  "idioma": "inglés",
+  "nombre": "Symphony - MHGU Orchestral Upgrade",
+  "url": "https://www.gamebrew.org/wiki/Symphony_-_MHGU_Orchestral_Upgrade_Switch",
+  "autor": "Handburger",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1723525200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Sustituye la música de título y aldeas por versiones orquestales de conciertos oficiales.",
+  "texto": "",
+  "tags": [
+   "GameBrew",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-27",
+  "tipo": "Externo",
+  "fuente": "GameBrew",
+  "subtipo": "Colección",
+  "idioma": "inglés",
+  "nombre": "List of Switch rom hacks",
+  "url": "https://www.gamebrew.org/wiki/List_of_Switch_rom_hacks",
+  "autor": "GameBrew",
+  "autor_url": "",
+  "categoria": "Colección",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Índice general de hacks de Switch que incluye las entradas de MHGU.",
+  "texto": "",
+  "tags": [
+   "GameBrew",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-28",
+  "tipo": "Externo",
+  "fuente": "GameBrew / GBAtemp",
+  "subtipo": "Herramienta",
+  "idioma": "inglés",
+  "nombre": "SimpleModManager",
+  "url": "https://gamebrew.org/wiki/SimpleModManager_Switch",
+  "autor": "nadrino",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Gestor homebrew genérico para activar mods LayeredFS desde la Switch.",
+  "texto": "",
+  "tags": [
+   "GameBrew / GBAtemp",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-29",
+  "tipo": "Externo",
+  "fuente": "switch.hacks.guide",
+  "subtipo": "Tutorial",
+  "idioma": "inglés",
+  "nombre": "Game modding with LayeredFS",
+  "url": "https://switch.hacks.guide/switch-guide/extras/game_modding/",
+  "autor": "NH Server",
+  "autor_url": "",
+  "categoria": "Tutorial",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Guía genérica para instalar mods romfs en Atmosphère por title ID.",
+  "texto": "",
+  "tags": [
+   "switch.hacks.guide",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-30",
+  "tipo": "Externo",
+  "fuente": "ResetEra",
+  "subtipo": "Comunidad",
+  "idioma": "inglés",
+  "nombre": "Hilo de ResetEra sobre MH antiguos",
+  "url": "https://www.resetera.com/threads/anyone-returning-to-or-playing-for-the-first-time-some-older-mh-games-after-wilds.1136808/page-2",
+  "autor": "varios",
+  "autor_url": "",
+  "categoria": "Comunidad",
+  "creado": null,
+  "modificado": 1742187600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Hilo de foro donde se recomiendan Rebalanced, 4U Charge Blade, pack HD y FPS altos.",
+  "texto": "",
+  "tags": [
+   "ResetEra",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-31",
+  "tipo": "Externo",
+  "fuente": "Poly3der",
+  "subtipo": "Colección",
+  "idioma": "inglés",
+  "nombre": "Poly3der MHGU mods (caído)",
+  "url": "https://rlos.poly3der.de/mhgu-mods.html",
+  "autor": "Poly3der",
+  "autor_url": "",
+  "categoria": "Colección",
+  "creado": null,
+  "modificado": 1609477200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Página personal con mods y guía para Ryujinx; el dominio ya no resuelve.",
+  "texto": "",
+  "tags": [
+   "Poly3der",
+   "inglés"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "foros_occidentales.md"
+ },
+ {
+  "id": "ext-32",
+  "tipo": "Externo",
+  "fuente": "Bilibili",
+  "subtipo": "Mod",
+  "idioma": "zh",
+  "nombre": "【怪物猎人GU】伤害显示MOD (Mod de números de daño)",
+  "url": "https://www.bilibili.com/video/BV1Xvpc6mEWB/",
+  "autor": "I-Lawrence-I",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1791262800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Muestra el daño en pantalla vía Forge; descarga en Baidu; funciona en Eden, Ryujinx y Switch.",
+  "texto": "",
+  "tags": [
+   "Bilibili",
+   "zh"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-33",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "zh/en",
+  "nombre": "Lawrence-al/forge (fork de Forge)",
+  "url": "https://github.com/Lawrence-al/forge",
+  "autor": "Lawrence-al",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Fork del framework de plugins Forge compatible con Switch física y emuladores.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh/en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Lawrence-al/forge",
+    "med": "https://opengraph.githubassets.com/1/Lawrence-al/forge"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-34",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "zh/en",
+  "nombre": "Lawrence-al/forge-rs",
+  "url": "https://github.com/Lawrence-al/forge-rs",
+  "autor": "Lawrence-al",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Variante de Forge en Rust para compilar plugins NRO que funcionan en Switch física.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh/en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Lawrence-al/forge-rs",
+    "med": "https://opengraph.githubassets.com/1/Lawrence-al/forge-rs"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-35",
+  "tipo": "Externo",
+  "fuente": "Bilibili",
+  "subtipo": "Mod",
+  "idioma": "zh",
+  "nombre": "【MHGU】forge版自动补道具MOD (Mod de reposición automática de objetos)",
+  "url": "https://www.bilibili.com/video/BV13tWU6QEbj/",
+  "autor": "清姬明明很可爱啊",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1794459600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Carga el set de objetos guardado al aceptar una misión (port de PC); descarga en 蓝奏云.",
+  "texto": "",
+  "tags": [
+   "Bilibili",
+   "zh"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-36",
+  "tipo": "Externo",
+  "fuente": "Bilibili",
+  "subtipo": "Colección",
+  "idioma": "zh",
+  "nombre": "怪猎GU简单整合分享 (Pack sencillo de mods para GU)",
+  "url": "https://www.bilibili.com/video/BV1EtHg6nEqH/",
+  "autor": "Gaazer",
+  "autor_url": "",
+  "categoria": "Colección",
+  "creado": null,
+  "modificado": 1792904400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Pack de mods de calidad de vida para GU, descarga en Baidu.",
+  "texto": "",
+  "tags": [
+   "Bilibili",
+   "zh"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-37",
+  "tipo": "Externo",
+  "fuente": "Bilibili",
+  "subtipo": "Colección",
+  "idioma": "zh",
+  "nombre": "【PC&安卓版】怪物猎人GU 静态重编译版 (MHGU recompilado para PC y Android)",
+  "url": "https://www.bilibili.com/video/BV1STnm6vEgz/",
+  "autor": "小vie猪猪",
+  "autor_url": "",
+  "categoria": "Colección",
+  "creado": null,
+  "modificado": 1792645200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Compilaciones de MHGURecomp con texturas HD, trucos y multijugador.",
+  "texto": "",
+  "tags": [
+   "Bilibili",
+   "zh"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-38",
+  "tipo": "Externo",
+  "fuente": "Bilibili",
+  "subtipo": "Colección",
+  "idioma": "zh",
+  "nombre": "下载即玩 1.3版本怪物猎人GU整合 60帧Mod (Pack listo para jugar con mod de 60 fps)",
+  "url": "https://www.bilibili.com/video/BV1AN4y1o7XJ/",
+  "autor": "",
+  "autor_url": "",
+  "categoria": "Colección",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Pack para emulador con 60 fps, misiones de evento y editor de partidas.",
+  "texto": "",
+  "tags": [
+   "Bilibili",
+   "zh"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-39",
+  "tipo": "Externo",
+  "fuente": "Bilibili",
+  "subtipo": "Tutorial",
+  "idioma": "zh",
+  "nombre": "《怪物猎人GU》高清纹理 4K+120帧 Mod (Texturas HD 4K y 120 fps)",
+  "url": "https://www.bilibili.com/video/BV14x4y1C7xK/",
+  "autor": "",
+  "autor_url": "",
+  "categoria": "Tutorial",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Vuelve a difundir el MHGU HD Project con instrucciones para Ryujinx y yuzu.",
+  "texto": "",
+  "tags": [
+   "Bilibili",
+   "zh"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-40",
+  "tipo": "Externo",
+  "fuente": "Bilibili",
+  "subtipo": "Tutorial",
+  "idioma": "zh",
+  "nombre": "【MHXX/GU】 yuzu模拟器 60/120帧 4K 中文 (yuzu a 60/120 fps en 4K)",
+  "url": "https://www.bilibili.com/video/BV1dBrTYsEX5/",
+  "autor": "",
+  "autor_url": "",
+  "categoria": "Tutorial",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Guía de mods de fps, partidas guardadas y misiones de evento para yuzu.",
+  "texto": "",
+  "tags": [
+   "Bilibili",
+   "zh"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-41",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "zh",
+  "nombre": "MHGU-Yuzu-ZR",
+  "url": "https://github.com/skeyep/MHGU-Yuzu-ZR",
+  "autor": "skeyep",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Pack de Espada larga con mecánicas de World, Rise y Wilds para yuzu 1734 y MHGU 1.4.0.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/skeyep/MHGU-Yuzu-ZR",
+    "med": "https://opengraph.githubassets.com/1/skeyep/MHGU-Yuzu-ZR"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-42",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "zh",
+  "nombre": "MHGU-Progressive-Sharpen",
+  "url": "https://github.com/Akumi-xu/MHGU-Progressive-Sharpen",
+  "autor": "Akumi-xu",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Afilado progresivo que se cancela rodando, para Recomp 0.16.0 con Forge 1.5.1.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Progressive-Sharpen",
+    "med": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Progressive-Sharpen"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-43",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "zh",
+  "nombre": "MHGU-Type5",
+  "url": "https://github.com/tsubami8/MHGU-Type5",
+  "autor": "tsubami8",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Esquema de control tipo World para las 14 armas en MHGURecomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/tsubami8/MHGU-Type5",
+    "med": "https://opengraph.githubassets.com/1/tsubami8/MHGU-Type5"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-44",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "zh/en",
+  "nombre": "mhgu-rise-hbg-feel",
+  "url": "https://github.com/872278144/mhgu-rise-hbg-feel",
+  "autor": "872278144",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Ballesta pesada con el apuntado y la esquiva de Rise en MHGURecomp 0.20.3.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh/en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/872278144/mhgu-rise-hbg-feel",
+    "med": "https://opengraph.githubassets.com/1/872278144/mhgu-rise-hbg-feel"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-45",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Proyecto",
+  "idioma": "zh",
+  "nombre": "SUYU-GURecomp",
+  "url": "https://github.com/GURecomp/SUYU-GURecomp/releases",
+  "autor": "GURecomp",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Antiguo proyecto de port a PC difundido en China; ya no se actualiza.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-46",
+  "tipo": "Externo",
+  "fuente": "GitCode/AtomGit",
+  "subtipo": "Proyecto",
+  "idioma": "zh",
+  "nombre": "MHGURecomp 镜像 (espejo de MHGURecomp)",
+  "url": "https://gitcode.com/gh_mirrors/mh/MHGURecomp",
+  "autor": "morerokk (espejo)",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Espejo chino del port nativo a PC de MHGU.",
+  "texto": "",
+  "tags": [
+   "GitCode/AtomGit",
+   "zh"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-47",
+  "tipo": "Externo",
+  "fuente": "CSDN",
+  "subtipo": "Tutorial",
+  "idioma": "zh",
+  "nombre": "MHGURecomp 快速上手 (guía rápida de MHGURecomp)",
+  "url": "https://blog.csdn.net/gitblog_00697/article/details/171666781",
+  "autor": "gitblog_00697",
+  "autor_url": "",
+  "categoria": "Tutorial",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Guía en chino para instalar MHGURecomp y extraer los archivos del juego.",
+  "texto": "",
+  "tags": [
+   "CSDN",
+   "zh"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-48",
+  "tipo": "Externo",
+  "fuente": "3DM",
+  "subtipo": "Comunidad",
+  "idioma": "zh",
+  "nombre": "怪物猎人XX 资源 (recursos de MHXX)",
+  "url": "https://www.3dmgame.com/games/monsterhunterxx/resource/",
+  "autor": "3DM",
+  "autor_url": "",
+  "categoria": "Comunidad",
+  "creado": null,
+  "modificado": 1730091600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Página de recursos del juego; solo tiene la base de datos Ping's MHXX Dex.",
+  "texto": "",
+  "tags": [
+   "3DM",
+   "zh"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-49",
+  "tipo": "Externo",
+  "fuente": "5ch",
+  "subtipo": "Comunidad",
+  "idioma": "ja",
+  "nombre": "[MHXX]モンスターハンター・ダブルクロス改造 7 (hilo de modificación de MHXX, parte 7)",
+  "url": "https://medaka.5ch.io/test/read.cgi/gameurawaza/1695808137/l50",
+  "autor": "anónimos",
+  "autor_url": "",
+  "categoria": "Comunidad",
+  "creado": null,
+  "modificado": 1695790800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Hilo de trucos, edición de partidas y CFW; último mensaje en noviembre de 2026.",
+  "texto": "",
+  "tags": [
+   "5ch",
+   "ja"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-50",
+  "tipo": "Externo",
+  "fuente": "GitHub Pages",
+  "subtipo": "Herramienta",
+  "idioma": "ja",
+  "nombre": "MHXX 改造クエスト作成 (creación de misiones modificadas)",
+  "url": "https://jun-suzu.github.io/MHXX/makequests.html",
+  "autor": "JUN-SUZU",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Guía y editor para crear e importar misiones modificadas en 3DS.",
+  "texto": "",
+  "tags": [
+   "GitHub Pages",
+   "ja"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-51",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "ja",
+  "nombre": "JUN-SUZU/MHXX",
+  "url": "https://github.com/JUN-SUZU/MHXX",
+  "autor": "JUN-SUZU",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Repositorio del editor de misiones de MHXX.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "ja"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/JUN-SUZU/MHXX",
+    "med": "https://opengraph.githubassets.com/1/JUN-SUZU/MHXX"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-52",
+  "tipo": "Externo",
+  "fuente": "Blogger",
+  "subtipo": "Parche",
+  "idioma": "ja",
+  "nombre": "MHXX Switch Ver. チートコード (códigos de trucos)",
+  "url": "https://yyoossk.blogspot.com/2022/03/nintendo-switch-ver.html",
+  "autor": "yyoossk",
+  "autor_url": "",
+  "categoria": "Parche",
+  "creado": null,
+  "modificado": 1646110800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Lista de códigos de trucos para MHXX en Switch.",
+  "texto": "",
+  "tags": [
+   "Blogger",
+   "ja"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-53",
+  "tipo": "Externo",
+  "fuente": "foobar24",
+  "subtipo": "Parche",
+  "idioma": "ja",
+  "nombre": "【改造コード】MHXX Switch ver.1.5.1 (códigos de modificación)",
+  "url": "https://foobar24.com/mhxx-151/",
+  "autor": "foobar24",
+  "autor_url": "",
+  "categoria": "Parche",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Códigos de trucos para la versión japonesa 1.5.1.",
+  "texto": "",
+  "tags": [
+   "foobar24",
+   "ja"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-54",
+  "tipo": "Externo",
+  "fuente": "Wazap!",
+  "subtipo": "Parche",
+  "idioma": "ja",
+  "nombre": "お金MAXなど便利なチートコードver1.4 (trucos de dinero al máximo y otros)",
+  "url": "https://wazap.com/cheat/%E9%A8%99%E3%81%97%E3%81%98%E3%82%83%E3%81%AA%E3%81%84%EF%BC%81%E3%81%8A%E9%87%91MAX%E3%81%AA%E3%81%A9%E6%A7%98%E3%80%85%E3%81%AA%E4%BE%BF%E5%88%A9%E3%81%AA%E3%83%81%E3%83%BC%E3%83%88%E3%82%B3%E3%83%BC%E3%83%89ver1.4/601429/",
+  "autor": "usuario de Wazap",
+  "autor_url": "",
+  "categoria": "Parche",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Códigos de trucos para la versión 1.4.",
+  "texto": "",
+  "tags": [
+   "Wazap!",
+   "ja"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-55",
+  "tipo": "Externo",
+  "fuente": "Naver Blog",
+  "subtipo": "Traducción",
+  "idioma": "ko",
+  "nombre": "몬스터 헌터 더블 크로스 한글패치 (parche de traducción al coreano)",
+  "url": "https://blog.naver.com/dudaos1123/221386674800",
+  "autor": "건방진용자",
+  "autor_url": "",
+  "categoria": "Traducción",
+  "creado": null,
+  "modificado": 1540702800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Traducción no oficial al coreano para 3DS (v1.4v2) y Switch 1.5.",
+  "texto": "",
+  "tags": [
+   "Naver Blog",
+   "ko"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-56",
+  "tipo": "Externo",
+  "fuente": "한글로게임",
+  "subtipo": "Traducción",
+  "idioma": "ko",
+  "nombre": "몬스터 헌터 더블 크로스 (ficha del parche)",
+  "url": "https://www.hangulogame.com/post/patch/3ds/1192/",
+  "autor": "건방진용자",
+  "autor_url": "",
+  "categoria": "Traducción",
+  "creado": null,
+  "modificado": 1540702800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Ficha de catálogo del parche coreano con el enlace al blog del autor.",
+  "texto": "",
+  "tags": [
+   "한글로게임",
+   "ko"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-57",
+  "tipo": "Externo",
+  "fuente": "opencourse.kr",
+  "subtipo": "Tutorial",
+  "idioma": "ko",
+  "nombre": "스위치 몬헌 더블크로스 한글화 패치 적용후기 (experiencia aplicando el parche coreano en Switch)",
+  "url": "https://www.opencourse.kr/2019-03-23-21/",
+  "autor": "opencourse",
+  "autor_url": "",
+  "categoria": "Tutorial",
+  "creado": null,
+  "modificado": 1553317200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Cómo instalar el parche coreano en Switch con CFW.",
+  "texto": "",
+  "tags": [
+   "opencourse.kr",
+   "ko"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-58",
+  "tipo": "Externo",
+  "fuente": "Cboard",
+  "subtipo": "Tutorial",
+  "idioma": "ko",
+  "nombre": "몬헌 더블크로스 스위치 한글화 방법 (método de traducción en Switch)",
+  "url": "https://cboard.net/p/%EB%AA%AC%ED%97%8C%20%EB%8D%94%EB%B8%94%ED%81%AC%EB%A1%9C%EC%8A%A4%20%EC%8A%A4%EC%9C%84%EC%B9%98%20%ED%95%9C%EA%B8%80%ED%99%94%20%EB%B0%A9%EB%B2%95%EA%B3%BC%20%ED%8A%B9%EC%A7%95",
+  "autor": "",
+  "autor_url": "",
+  "categoria": "Tutorial",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Explica cómo traducir al coreano la versión de Switch.",
+  "texto": "",
+  "tags": [
+   "Cboard",
+   "ko"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-59",
+  "tipo": "Externo",
+  "fuente": "DCinside",
+  "subtipo": "Comunidad",
+  "idioma": "ko",
+  "nombre": "몬스터헌터 갤러리 (galería de Monster Hunter)",
+  "url": "https://m.dcinside.com/board/monsterhunter/2571581",
+  "autor": "usuarios",
+  "autor_url": "",
+  "categoria": "Comunidad",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Galería general de MH con hilos de ayuda sobre el parche coreano y emuladores.",
+  "texto": "",
+  "tags": [
+   "DCinside",
+   "ko"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-60",
+  "tipo": "Externo",
+  "fuente": "DCinside",
+  "subtipo": "Comunidad",
+  "idioma": "ko",
+  "nombre": "몬스터헌터 마이너 갤러리 mhdc (galería menor de Monster Hunter)",
+  "url": "https://gall.dcinside.com/mgallery/board/lists/?id=mhdc",
+  "autor": "usuarios",
+  "autor_url": "",
+  "categoria": "Comunidad",
+  "creado": null,
+  "modificado": null,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Galería menor con avisos sobre instalación de mods y datos de XX.",
+  "texto": "",
+  "tags": [
+   "DCinside",
+   "ko"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "fuentes_asiaticas.md"
+ },
+ {
+  "id": "ext-61",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Proyecto",
+  "idioma": "zh",
+  "nombre": "mhgu-mods (Extreme Style / 极之型 SDK)",
+  "url": "https://github.com/super-wzk/mhgu-mods",
+  "autor": "super-wzk",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": 1796014800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "SDK Rust y plugins Forge con estilos extremos de Frontier (GS, LS, SnS, DB, SA, GL), tonfa y hacha magnética.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/super-wzk/mhgu-mods",
+    "med": "https://opengraph.githubassets.com/1/super-wzk/mhgu-mods"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-62",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en/zh",
+  "nombre": "MHGU-Extreme-Tonfa",
+  "url": "https://github.com/sasikikyo/MHGU-Extreme-Tonfa",
+  "autor": "sasikikyo",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1795669200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Port en desarrollo de la Tonfa Extreme Style de Frontier para Recomp y Switch con Forge.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en/zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/sasikikyo/MHGU-Extreme-Tonfa",
+    "med": "https://opengraph.githubassets.com/1/sasikikyo/MHGU-Extreme-Tonfa"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-63",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "-MHGU-Extreme-Tonfa",
+  "url": "https://github.com/sasikikyo/-MHGU-Extreme-Tonfa",
+  "autor": "sasikikyo",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1795496400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Versión anterior de la tonfa extrema para Recomp 0.18 con Definitive Edition.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/sasikikyo/-MHGU-Extreme-Tonfa",
+    "med": "https://opengraph.githubassets.com/1/sasikikyo/-MHGU-Extreme-Tonfa"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-64",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "forge-rs",
+  "url": "https://github.com/Fexty12573/forge-rs",
+  "autor": "Fexty12573",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1794718800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Crates de Rust para crear plugins de MHGU Forge.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Fexty12573/forge-rs",
+    "med": "https://opengraph.githubassets.com/1/Fexty12573/forge-rs"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-65",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "mhgu-dti-dumper",
+  "url": "https://github.com/Fexty12573/mhgu-dti-dumper",
+  "autor": "Fexty12573",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1789362000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Plugin Forge que vuelca la información DTI de clases del juego.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Fexty12573/mhgu-dti-dumper",
+    "med": "https://opengraph.githubassets.com/1/Fexty12573/mhgu-dti-dumper"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-66",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGUQuestEditor",
+  "url": "https://github.com/Fexty12573/MHGUQuestEditor",
+  "autor": "Fexty12573",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1750395600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Editor de misiones para MHGU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Fexty12573/MHGUQuestEditor",
+    "med": "https://opengraph.githubassets.com/1/Fexty12573/MHGUQuestEditor"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-67",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "mhw-gui-editor",
+  "url": "https://github.com/Fexty12573/mhw-gui-editor",
+  "autor": "Fexty12573",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1745557200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Editor de archivos GUI de MHW compatible también con MHGU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Fexty12573/mhw-gui-editor",
+    "med": "https://opengraph.githubassets.com/1/Fexty12573/mhw-gui-editor"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-68",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "forge (copia jeffi6375)",
+  "url": "https://github.com/jeffi6375/forge",
+  "autor": "jeffi6375",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1775710800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Copia del entorno Forge de MHGU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/jeffi6375/forge",
+    "med": "https://opengraph.githubassets.com/1/jeffi6375/forge"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-69",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "forge-pc",
+  "url": "https://github.com/GURecomp/forge-pc",
+  "autor": "GURecomp",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1792645200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Cargador de mods drag-and-drop para la build PC recompilada.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/GURecomp/forge-pc",
+    "med": "https://opengraph.githubassets.com/1/GURecomp/forge-pc"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-70",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Proyecto",
+  "idioma": "en",
+  "nombre": "SUYU-GURecomp",
+  "url": "https://github.com/GURecomp/SUYU-GURecomp",
+  "autor": "GURecomp",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": 1792645200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Suyu con recompilación estática AArch32 para juegos de 32 bits como MHGU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/GURecomp/SUYU-GURecomp",
+    "med": "https://opengraph.githubassets.com/1/GURecomp/SUYU-GURecomp"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-71",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU-NEX",
+  "url": "https://github.com/GURecomp/MHGU-NEX",
+  "autor": "GURecomp",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1792645200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Servidor NEX autoalojado para jugar MHGU online.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/GURecomp/MHGU-NEX",
+    "med": "https://opengraph.githubassets.com/1/GURecomp/MHGU-NEX"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-72",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Proyecto",
+  "idioma": "en/es",
+  "nombre": "gu-native",
+  "url": "https://github.com/khorne-hub/gu-native",
+  "autor": "khorne-hub",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": 1795237200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Port nativo de MHGU para Android con controles táctiles y para PC.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en/es"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/khorne-hub/gu-native",
+    "med": "https://opengraph.githubassets.com/1/khorne-hub/gu-native"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-73",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Proyecto",
+  "idioma": "zh/en",
+  "nombre": "gu-native (fork)",
+  "url": "https://github.com/xutonghe0-ux/gu-native",
+  "autor": "xutonghe0-ux",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": 1794286800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Fork Android de la recomp con multijugador ENet directo e interfaz trilingüe.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh/en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/xutonghe0-ux/gu-native",
+    "med": "https://opengraph.githubassets.com/1/xutonghe0-ux/gu-native"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-74",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Proyecto",
+  "idioma": "en",
+  "nombre": "MHGU-Relink",
+  "url": "https://github.com/MEKCCK/MHGU-Relink",
+  "autor": "MEKCCK",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": 1796101200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "MHGU recompilado para PC y Android con red en Rust.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/MEKCCK/MHGU-Relink",
+    "med": "https://opengraph.githubassets.com/1/MEKCCK/MHGU-Relink"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-75",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Proyecto",
+  "idioma": "en",
+  "nombre": "mhgu-recomp-ios",
+  "url": "https://github.com/mokaillustra/mhgu-recomp-ios",
+  "autor": "mokaillustra",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": 1795582800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Port comunitario de MHGU Recomp a iOS y iPadOS.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/mokaillustra/mhgu-recomp-ios",
+    "med": "https://opengraph.githubassets.com/1/mokaillustra/mhgu-recomp-ios"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-76",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Proyecto",
+  "idioma": "en",
+  "nombre": "MHGURecomp-iOS",
+  "url": "https://github.com/cerroverb/MHGURecomp-iOS",
+  "autor": "cerroverb",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": 1795755600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Fork iOS de MHGURecomp actualizado con cada versión.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/cerroverb/MHGURecomp-iOS",
+    "med": "https://opengraph.githubassets.com/1/cerroverb/MHGURecomp-iOS"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-77",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Proyecto",
+  "idioma": "en",
+  "nombre": "MHGURecomp-iOS",
+  "url": "https://github.com/WiseManChris/MHGURecomp-iOS",
+  "autor": "WiseManChris",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": 1793336400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Otro fork iOS de MHGURecomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/WiseManChris/MHGURecomp-iOS",
+    "med": "https://opengraph.githubassets.com/1/WiseManChris/MHGURecomp-iOS"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-78",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Proyecto",
+  "idioma": "zh",
+  "nombre": "MHGURecomp-iOS-zh",
+  "url": "https://github.com/Darkwei333/MHGURecomp-iOS-zh",
+  "autor": "Darkwei333",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": 1794459600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Fork iOS con menús en chino simplificado.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Darkwei333/MHGURecomp-iOS-zh",
+    "med": "https://opengraph.githubassets.com/1/Darkwei333/MHGURecomp-iOS-zh"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-79",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Proyecto",
+  "idioma": "en",
+  "nombre": "MHGURecomp-nonavx2",
+  "url": "https://github.com/FitraRiadi/MHGURecomp-nonavx2",
+  "autor": "FitraRiadi",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": 1795323600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Build de MHGURecomp sin AVX2 para CPU antiguas.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/FitraRiadi/MHGURecomp-nonavx2",
+    "med": "https://opengraph.githubassets.com/1/FitraRiadi/MHGURecomp-nonavx2"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-80",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Proyecto",
+  "idioma": "zh",
+  "nombre": "MHGURecomp-cn",
+  "url": "https://github.com/lnngml669/MHGURecomp-cn",
+  "autor": "lnngml669",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": 1794459600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Variante china de MHGURecomp (sin descripción).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/lnngml669/MHGURecomp-cn",
+    "med": "https://opengraph.githubassets.com/1/lnngml669/MHGURecomp-cn"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-81",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Proyecto",
+  "idioma": "en",
+  "nombre": "MHGU-Recomp-low",
+  "url": "https://github.com/Randyh-25/MHGU-Recomp-low",
+  "autor": "Randyh-25",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": 1794718800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Variante de la recomp para equipos modestos (sin descripción).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Randyh-25/MHGU-Recomp-low",
+    "med": "https://opengraph.githubassets.com/1/Randyh-25/MHGU-Recomp-low"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-82",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "mhgurecomp-fsr4-module",
+  "url": "https://github.com/Huss3A/mhgurecomp-fsr4-module",
+  "autor": "Huss3A",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1793941200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Módulo de motor que añade AMD FSR 4 a la recomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Huss3A/mhgurecomp-fsr4-module",
+    "med": "https://opengraph.githubassets.com/1/Huss3A/mhgurecomp-fsr4-module"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-83",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Parche",
+  "idioma": "en",
+  "nombre": "MHGURecomp_FSR4_LightweightPatcher",
+  "url": "https://github.com/radarblack/MHGURecomp_FSR4_LightweightPatcher",
+  "autor": "radarblack",
+  "autor_url": "",
+  "categoria": "Parche",
+  "creado": null,
+  "modificado": 1793682000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Parcheador que reactiva FSR4 en la recomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/radarblack/MHGURecomp_FSR4_LightweightPatcher",
+    "med": "https://opengraph.githubassets.com/1/radarblack/MHGURecomp_FSR4_LightweightPatcher"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-84",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "mhgu-dlss",
+  "url": "https://github.com/lick-mee/mhgu-dlss",
+  "autor": "lick-mee",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1793768400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "DLAA/DLSS para MHGU Recomp mediante proxy Vulkan y menú Forge.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/lick-mee/mhgu-dlss",
+    "med": "https://opengraph.githubassets.com/1/lick-mee/mhgu-dlss"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-85",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MHGURecomp-Camera-Native",
+  "url": "https://github.com/radarblack/MHGURecomp-Camera-Native",
+  "autor": "radarblack",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1796014800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Módulo que modifica la cámara en la recomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/radarblack/MHGURecomp-Camera-Native",
+    "med": "https://opengraph.githubassets.com/1/radarblack/MHGURecomp-Camera-Native"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-86",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MHGURecomp-Keyboard-Native",
+  "url": "https://github.com/radarblack/MHGURecomp-Keyboard-Native",
+  "autor": "radarblack",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795669200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Mejora los controles de teclado de la recomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/radarblack/MHGURecomp-Keyboard-Native",
+    "med": "https://opengraph.githubassets.com/1/radarblack/MHGURecomp-Keyboard-Native"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-87",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MHGURecomp-Focus-Mode",
+  "url": "https://github.com/radarblack/MHGURecomp-Focus-Mode",
+  "autor": "radarblack",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795755600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Añade un modo de enfoque (Focus Mode) a MHGU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/radarblack/MHGURecomp-Focus-Mode",
+    "med": "https://opengraph.githubassets.com/1/radarblack/MHGURecomp-Focus-Mode"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-88",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGURecompModManager",
+  "url": "https://github.com/IPAO69/MHGURecompModManager",
+  "autor": "IPAO69",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1796014800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Gestor de mods para Windows que valida romfs/exefs y el orden de carga.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/IPAO69/MHGURecompModManager",
+    "med": "https://opengraph.githubassets.com/1/IPAO69/MHGURecompModManager"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-89",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "dreamSort",
+  "url": "https://github.com/RTHKKona/dreamSort",
+  "autor": "RTHKKona",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1795755600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Gestor de mods de MHGU para Ryujinx, Eden y Recomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/RTHKKona/dreamSort",
+    "med": "https://opengraph.githubassets.com/1/RTHKKona/dreamSort"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-90",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGULauncher",
+  "url": "https://github.com/POYZINIS/MHGULauncher",
+  "autor": "POYZINIS",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1793509200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Lanzador para MHGU Recomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/POYZINIS/MHGULauncher",
+    "med": "https://opengraph.githubassets.com/1/POYZINIS/MHGULauncher"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-91",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "zh",
+  "nombre": "mhgu-tool",
+  "url": "https://github.com/biigdrong/mhgu-tool",
+  "autor": "biigdrong",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1793854800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Asistente para desplegar MHGURecomp y gu-native.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/biigdrong/mhgu-tool",
+    "med": "https://opengraph.githubassets.com/1/biigdrong/mhgu-tool"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-92",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "mhgu-mod-updater",
+  "url": "https://github.com/Rikiar73574/mhgu-mod-updater",
+  "autor": "Rikiar73574",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1795150800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Actualizador portátil de los mods de Rikiar73574.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Rikiar73574/mhgu-mod-updater",
+    "med": "https://opengraph.githubassets.com/1/Rikiar73574/mhgu-mod-updater"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-93",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Tutorial",
+  "idioma": "en",
+  "nombre": "MHGU-Modding",
+  "url": "https://github.com/RTHKKona/MHGU-Modding",
+  "autor": "RTHKKona",
+  "autor_url": "",
+  "categoria": "Tutorial",
+  "creado": null,
+  "modificado": 1793682000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Wiki de modding de MHGU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/RTHKKona/MHGU-Modding",
+    "med": "https://opengraph.githubassets.com/1/RTHKKona/MHGU-Modding"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-94",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Colección",
+  "idioma": "en",
+  "nombre": "MHGU-Definitive-Edition-Packages",
+  "url": "https://github.com/Scrimas/MHGU-Definitive-Edition-Packages",
+  "autor": "Scrimas",
+  "autor_url": "",
+  "categoria": "Colección",
+  "creado": null,
+  "modificado": 1795842000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Paquetes de las versiones de Definitive Edition.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Scrimas/MHGU-Definitive-Edition-Packages",
+    "med": "https://opengraph.githubassets.com/1/Scrimas/MHGU-Definitive-Edition-Packages"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-95",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "MH4U-port-to-MHGU (fork)",
+  "url": "https://github.com/Lawrence-al/MH4U-port-to-MHGU",
+  "autor": "Lawrence-al",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1792558800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Fork del port de monstruos de MH4U (nombre antiguo de Definitive Edition).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Lawrence-al/MH4U-port-to-MHGU",
+    "med": "https://opengraph.githubassets.com/1/Lawrence-al/MH4U-port-to-MHGU"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-96",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MH4U-native",
+  "url": "https://github.com/Twelve-eight/MH4U-native",
+  "autor": "Twelve-eight",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1792818000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Adapta el port de MH4U a la build PC como plugin Forge.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Twelve-eight/MH4U-native",
+    "med": "https://opengraph.githubassets.com/1/Twelve-eight/MH4U-native"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-97",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "MHXX-events-on-MHGU-Recomp",
+  "url": "https://github.com/Bubblyx86/MHXX-events-on-MHGU-Recomp",
+  "autor": "Bubblyx86",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1794891600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Restaura eventos y colaboraciones de MHXX en MHGU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Bubblyx86/MHXX-events-on-MHGU-Recomp",
+    "med": "https://opengraph.githubassets.com/1/Bubblyx86/MHXX-events-on-MHGU-Recomp"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-98",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Colección",
+  "idioma": "pt",
+  "nombre": "MHXX-MHGU-Definitive-Pack-BR",
+  "url": "https://github.com/kevyngustin/MHXX-MHGU-Definitive-Pack-BR",
+  "autor": "kevyngustin",
+  "autor_url": "",
+  "categoria": "Colección",
+  "creado": null,
+  "modificado": 1794027600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Paquete para emular MHXX (3DS) y MHGU (Switch) en portugués.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "pt"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/kevyngustin/MHXX-MHGU-Definitive-Pack-BR",
+    "med": "https://opengraph.githubassets.com/1/kevyngustin/MHXX-MHGU-Definitive-Pack-BR"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-99",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU-HD-Editor",
+  "url": "https://github.com/Luckyguess-0/MHGU-HD-Editor",
+  "autor": "Luckyguess-0",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1669698000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Opciones de configuración del mod HD de MHGU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Luckyguess-0/MHGU-HD-Editor",
+    "med": "https://opengraph.githubassets.com/1/Luckyguess-0/MHGU-HD-Editor"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-100",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Colección",
+  "idioma": "en",
+  "nombre": "MHGUweapons-mod",
+  "url": "https://github.com/zenn772/MHGUweapons-mod",
+  "autor": "zenn772",
+  "autor_url": "",
+  "categoria": "Colección",
+  "creado": null,
+  "modificado": 1796101200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Repositorio de los mods de armas del autor.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/zenn772/MHGUweapons-mod",
+    "med": "https://opengraph.githubassets.com/1/zenn772/MHGUweapons-mod"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-101",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "WeaponMod",
+  "url": "https://github.com/ZoeryaXD/WeaponMod",
+  "autor": "ZoeryaXD",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1796014800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Modelo de arma modificado para MHGU (sin descripción).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/ZoeryaXD/WeaponMod",
+    "med": "https://opengraph.githubassets.com/1/ZoeryaXD/WeaponMod"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-102",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "zh/en",
+  "nombre": "MHGU-World-Style-Long-Sword-Rise-Moveset-Port",
+  "url": "https://github.com/Akumi-xu/MHGU-World-Style-Long-Sword-Rise-Moveset-Port",
+  "autor": "Akumi-xu",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1796014800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Espada larga estilo World con movimientos de Rise para la recomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh/en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-World-Style-Long-Sword-Rise-Moveset-Port",
+    "med": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-World-Style-Long-Sword-Rise-Moveset-Port"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-103",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "zh",
+  "nombre": "MHGU-Wilds-Long-Sword",
+  "url": "https://github.com/zeta233/MHGU-Wilds-Long-Sword",
+  "autor": "zeta233",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1795842000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Porta los movimientos de espada larga de Wilds a MHGU Recomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/zeta233/MHGU-Wilds-Long-Sword",
+    "med": "https://opengraph.githubassets.com/1/zeta233/MHGU-Wilds-Long-Sword"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-104",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "WORLD-RISE-Iai-LS-MOD-MHGU",
+  "url": "https://github.com/aquesblaze/WORLD-RISE-Iai-LS-MOD-MHGU",
+  "autor": "aquesblaze",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1796101200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Mod de espada larga con Iai de World/Rise (sin descripción).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/aquesblaze/WORLD-RISE-Iai-LS-MOD-MHGU",
+    "med": "https://opengraph.githubassets.com/1/aquesblaze/WORLD-RISE-Iai-LS-MOD-MHGU"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-105",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "zh/en",
+  "nombre": "MHGU-Rise-Sharpness-HUD",
+  "url": "https://github.com/Akumi-xu/MHGU-Rise-Sharpness-HUD",
+  "autor": "Akumi-xu",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1796014800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Barra de filo y efectos de Sunbreak en la recomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh/en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Rise-Sharpness-HUD",
+    "med": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Rise-Sharpness-HUD"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-106",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "zh/en",
+  "nombre": "MHGU-Wyvern-Riding",
+  "url": "https://github.com/Akumi-xu/MHGU-Wyvern-Riding",
+  "autor": "Akumi-xu",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1795842000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Monta de wyverns con relevos y remates.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh/en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Wyvern-Riding",
+    "med": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Wyvern-Riding"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-107",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "mhgu-world-sharpness-gauge",
+  "url": "https://github.com/PurplefinNeptuna/mhgu-world-sharpness-gauge",
+  "autor": "PurplefinNeptuna",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795842000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Barra de filo al estilo World.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/PurplefinNeptuna/mhgu-world-sharpness-gauge",
+    "med": "https://opengraph.githubassets.com/1/PurplefinNeptuna/mhgu-world-sharpness-gauge"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-108",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "zh",
+  "nombre": "MHGU-Charge-Blade-To-4G",
+  "url": "https://github.com/Lawrence-al/MHGU-Charge-Blade-To-4G",
+  "autor": "Lawrence-al",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1794718800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Ajusta la hacha cargada de MHGU al estilo de MH4G.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Lawrence-al/MHGU-Charge-Blade-To-4G",
+    "med": "https://opengraph.githubassets.com/1/Lawrence-al/MHGU-Charge-Blade-To-4G"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-109",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "mhgu-rise-ai",
+  "url": "https://github.com/Ronglynn/mhgu-rise-ai",
+  "autor": "Ronglynn",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1794805200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Proyecto de MHGU relacionado con Rise (sin descripción).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Ronglynn/mhgu-rise-ai",
+    "med": "https://opengraph.githubassets.com/1/Ronglynn/mhgu-rise-ai"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-110",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MHGU-Compat",
+  "url": "https://github.com/adrianfernando617-byte/MHGU-Compat",
+  "autor": "adrianfernando617-byte",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795928400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Capa de compatibilidad que reasigna acciones de movesets modificados.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/adrianfernando617-byte/MHGU-Compat",
+    "med": "https://opengraph.githubassets.com/1/adrianfernando617-byte/MHGU-Compat"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-111",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "rise-to-gu",
+  "url": "https://github.com/Twelve-eight/rise-to-gu",
+  "autor": "Twelve-eight",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1795928400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Convierte formatos de colisión, malla, movimiento y combate entre MHGU y MHRS.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Twelve-eight/rise-to-gu",
+    "med": "https://opengraph.githubassets.com/1/Twelve-eight/rise-to-gu"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-112",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "zh",
+  "nombre": "mhgu-ns--",
+  "url": "https://github.com/lvmou2003/mhgu-ns--",
+  "autor": "lvmou2003",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1793595600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Contraataque Iai de espada larga usable en Switch con Atmosphère.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/lvmou2003/mhgu-ns--",
+    "med": "https://opengraph.githubassets.com/1/lvmou2003/mhgu-ns--"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-113",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "pt",
+  "nombre": "MHGU-LS-Spirit-Mod",
+  "url": "https://github.com/robertjuniu/MHGU-LS-Spirit-Mod",
+  "autor": "robertjuniu",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1792904400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Port del mod de espada larga de 东方朔3923 para Eden Android.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "pt"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/robertjuniu/MHGU-LS-Spirit-Mod",
+    "med": "https://opengraph.githubassets.com/1/robertjuniu/MHGU-LS-Spirit-Mod"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-114",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MHGU-Wishlist",
+  "url": "https://github.com/ZellD-0371/MHGU-Wishlist",
+  "autor": "ZellD-0371",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795928400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Mod Forge de lista de deseos de materiales.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/ZellD-0371/MHGU-Wishlist",
+    "med": "https://opengraph.githubassets.com/1/ZellD-0371/MHGU-Wishlist"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-115",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MHGU-Skill-Simulator",
+  "url": "https://github.com/ZellD-0371/MHGU-Skill-Simulator",
+  "autor": "ZellD-0371",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795928400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Simulador de habilidades de armadura dentro del juego.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/ZellD-0371/MHGU-Skill-Simulator",
+    "med": "https://opengraph.githubassets.com/1/ZellD-0371/MHGU-Skill-Simulator"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-116",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MHGU-Better-Monster-Information",
+  "url": "https://github.com/ZellD-0371/MHGU-Better-Monster-Information",
+  "autor": "ZellD-0371",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795928400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Añade una página de información de monstruos a las Notas del cazador.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/ZellD-0371/MHGU-Better-Monster-Information",
+    "med": "https://opengraph.githubassets.com/1/ZellD-0371/MHGU-Better-Monster-Information"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-117",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MHGU-Better-Skillinfo",
+  "url": "https://github.com/ZellD-0371/MHGU-Better-Skillinfo",
+  "autor": "ZellD-0371",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795842000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Mejora la información de habilidades en 1.4.0.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/ZellD-0371/MHGU-Better-Skillinfo",
+    "med": "https://opengraph.githubassets.com/1/ZellD-0371/MHGU-Better-Skillinfo"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-118",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Parche",
+  "idioma": "ko",
+  "nombre": "MHGU-KoreanPatch",
+  "url": "https://github.com/ZellD-0371/MHGU-KoreanPatch",
+  "autor": "ZellD-0371",
+  "autor_url": "",
+  "categoria": "Parche",
+  "creado": null,
+  "modificado": 1795928400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Adapta el parche de traducción al coreano a la versión inglesa 1.4.0.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "ko"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/ZellD-0371/MHGU-KoreanPatch",
+    "med": "https://opengraph.githubassets.com/1/ZellD-0371/MHGU-KoreanPatch"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-119",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "ko",
+  "nombre": "MHXX-GU-Save-Data-Transfer",
+  "url": "https://github.com/ZellD-0371/MHXX-GU-Save-Data-Transfer",
+  "autor": "ZellD-0371",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1793336400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Convierte partidas guardadas entre la versión japonesa y la global.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "ko"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/ZellD-0371/MHXX-GU-Save-Data-Transfer",
+    "med": "https://opengraph.githubassets.com/1/ZellD-0371/MHXX-GU-Save-Data-Transfer"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-120",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MHGU-LootTweaks",
+  "url": "https://github.com/NicolasCunha/MHGU-LootTweaks",
+  "autor": "NicolasCunha",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1794718800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Ajusta botín, objetos raros y recompensas desde el menú Forge.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/NicolasCunha/MHGU-LootTweaks",
+    "med": "https://opengraph.githubassets.com/1/NicolasCunha/MHGU-LootTweaks"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-121",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MHGU-KillCount",
+  "url": "https://github.com/NicolasCunha/MHGU-KillCount",
+  "autor": "NicolasCunha",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1794718800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Configura cuántas muertes cuenta cada monstruo en las misiones.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/NicolasCunha/MHGU-KillCount",
+    "med": "https://opengraph.githubassets.com/1/NicolasCunha/MHGU-KillCount"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-122",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MHGU-CorpseLastLonger",
+  "url": "https://github.com/NicolasCunha/MHGU-CorpseLastLonger",
+  "autor": "NicolasCunha",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1794718800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Duración configurable de los cadáveres de monstruos.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/NicolasCunha/MHGU-CorpseLastLonger",
+    "med": "https://opengraph.githubassets.com/1/NicolasCunha/MHGU-CorpseLastLonger"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-123",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MHGU-QuickResult",
+  "url": "https://github.com/NicolasCunha/MHGU-QuickResult",
+  "autor": "NicolasCunha",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1794632400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Salta la pantalla de misión completada.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/NicolasCunha/MHGU-QuickResult",
+    "med": "https://opengraph.githubassets.com/1/NicolasCunha/MHGU-QuickResult"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-124",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU-HuntDiag",
+  "url": "https://github.com/NicolasCunha/MHGU-HuntDiag",
+  "autor": "NicolasCunha",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1794718800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Plugin de diagnóstico para hacer ingeniería inversa de monstruos y misiones.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/NicolasCunha/MHGU-HuntDiag",
+    "med": "https://opengraph.githubassets.com/1/NicolasCunha/MHGU-HuntDiag"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-125",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "mhgu-utility",
+  "url": "https://github.com/Rikiar73574/mhgu-utility",
+  "autor": "Rikiar73574",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1796101200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Objetos, árboles de armas, fuentes de recolección y wishlists dentro del juego.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Rikiar73574/mhgu-utility",
+    "med": "https://opengraph.githubassets.com/1/Rikiar73574/mhgu-utility"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-126",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "mhgu-armor-fusion",
+  "url": "https://github.com/Rikiar73574/mhgu-armor-fusion",
+  "autor": "Rikiar73574",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795496400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Fusión (transmog) de armaduras nativa desde la forja.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Rikiar73574/mhgu-armor-fusion",
+    "med": "https://opengraph.githubassets.com/1/Rikiar73574/mhgu-armor-fusion"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-127",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "mhgu-huntlog",
+  "url": "https://github.com/Rikiar73574/mhgu-huntlog",
+  "autor": "Rikiar73574",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1795496400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Overlay de PV, grabador de cacerías y panel de historial.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Rikiar73574/mhgu-huntlog",
+    "med": "https://opengraph.githubassets.com/1/Rikiar73574/mhgu-huntlog"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-128",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "mhgu-field-qol",
+  "url": "https://github.com/mhvuze/mhgu-field-qol",
+  "autor": "mhvuze",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795582800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Recolección de un punto con una pulsación y entregas en cualquier sitio.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/mhvuze/mhgu-field-qol",
+    "med": "https://opengraph.githubassets.com/1/mhvuze/mhgu-field-qol"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-129",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "mhgu-camera-distance",
+  "url": "https://github.com/mhvuze/mhgu-camera-distance",
+  "autor": "mhvuze",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1794805200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Ajusta en vivo la distancia de la cámara.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/mhvuze/mhgu-camera-distance",
+    "med": "https://opengraph.githubassets.com/1/mhvuze/mhgu-camera-distance"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-130",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "mhxx-kit-ntr",
+  "url": "https://github.com/mhvuze/mhxx-kit-ntr",
+  "autor": "mhvuze",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1489640400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Plugin NTR para MHXX de 3DS con funciones varias.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/mhvuze/mhxx-kit-ntr",
+    "med": "https://opengraph.githubassets.com/1/mhvuze/mhxx-kit-ntr"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-131",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "mhgu-gathering-map",
+  "url": "https://github.com/lick-mee/mhgu-gathering-map",
+  "autor": "lick-mee",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1794286800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Muestra los puntos de recolección con iconos en el mapa.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/lick-mee/mhgu-gathering-map",
+    "med": "https://opengraph.githubassets.com/1/lick-mee/mhgu-gathering-map"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-132",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "mhgu-confirm-on-x",
+  "url": "https://github.com/lick-mee/mhgu-confirm-on-x",
+  "autor": "lick-mee",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1793768400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Confirma en los menús con el botón inferior (Cruz/A).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/lick-mee/mhgu-confirm-on-x",
+    "med": "https://opengraph.githubassets.com/1/lick-mee/mhgu-confirm-on-x"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-133",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "mhgu-hd-hunter-font",
+  "url": "https://github.com/lick-mee/mhgu-hd-hunter-font",
+  "autor": "lick-mee",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1792904400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Texto del juego nítido a 2x en la recomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/lick-mee/mhgu-hd-hunter-font",
+    "med": "https://opengraph.githubassets.com/1/lick-mee/mhgu-hd-hunter-font"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-134",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "mhgu-damage-numbers",
+  "url": "https://github.com/PurplefinNeptuna/mhgu-damage-numbers",
+  "autor": "PurplefinNeptuna",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795842000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Números de daño flotantes.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/PurplefinNeptuna/mhgu-damage-numbers",
+    "med": "https://opengraph.githubassets.com/1/PurplefinNeptuna/mhgu-damage-numbers"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-135",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "mhgu-lock-on-target",
+  "url": "https://github.com/PurplefinNeptuna/mhgu-lock-on-target",
+  "autor": "PurplefinNeptuna",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795842000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Fijado de objetivo sobre monstruos.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/PurplefinNeptuna/mhgu-lock-on-target",
+    "med": "https://opengraph.githubassets.com/1/PurplefinNeptuna/mhgu-lock-on-target"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-136",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "mhgu-key-quest-markers",
+  "url": "https://github.com/PurplefinNeptuna/mhgu-key-quest-markers",
+  "autor": "PurplefinNeptuna",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795669200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Marca las misiones clave.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/PurplefinNeptuna/mhgu-key-quest-markers",
+    "med": "https://opengraph.githubassets.com/1/PurplefinNeptuna/mhgu-key-quest-markers"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-137",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "mhgu-please-do-better",
+  "url": "https://github.com/PurplefinNeptuna/mhgu-please-do-better",
+  "autor": "PurplefinNeptuna",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795842000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Plugin de mejoras varias (sin descripción).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/PurplefinNeptuna/mhgu-please-do-better",
+    "med": "https://opengraph.githubassets.com/1/PurplefinNeptuna/mhgu-please-do-better"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-138",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "zh/en",
+  "nombre": "MHGU-Native-Mod-Menu",
+  "url": "https://github.com/Akumi-xu/MHGU-Native-Mod-Menu",
+  "autor": "Akumi-xu",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1796014800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Menú nativo para activar mods y ajustar parámetros en vivo.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh/en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Native-Mod-Menu",
+    "med": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Native-Mod-Menu"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-139",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "zh",
+  "nombre": "MHGU-Free-Transmog",
+  "url": "https://github.com/Akumi-xu/MHGU-Free-Transmog",
+  "autor": "Akumi-xu",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795669200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Transmog libre del cazador y del felyne desde el menú nativo.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Free-Transmog",
+    "med": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Free-Transmog"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-140",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "zh",
+  "nombre": "MHGU-Three-Palicos",
+  "url": "https://github.com/Akumi-xu/MHGU-Three-Palicos",
+  "autor": "Akumi-xu",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1794978000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Tres felynes acompañantes en solitario.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Three-Palicos",
+    "med": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Three-Palicos"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-141",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "zh",
+  "nombre": "MHGU-Palico-No-Aggro",
+  "url": "https://github.com/Akumi-xu/MHGU-Palico-No-Aggro",
+  "autor": "Akumi-xu",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1794978000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Los monstruos dejan de fijar a los felynes acompañantes.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Palico-No-Aggro",
+    "med": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Palico-No-Aggro"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-142",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "zh",
+  "nombre": "MHGU-Monster-Teleport",
+  "url": "https://github.com/Akumi-xu/MHGU-Monster-Teleport",
+  "autor": "Akumi-xu",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1794978000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Teletransporte a la zona del monstruo grande en solitario.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Monster-Teleport",
+    "med": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Monster-Teleport"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-143",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MHGU-Monster-Corpses",
+  "url": "https://github.com/Akumi-xu/MHGU-Monster-Corpses",
+  "autor": "Akumi-xu",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795410000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Permite golpear cadáveres con desaparición original.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Monster-Corpses",
+    "med": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Monster-Corpses"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-144",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MHGU-Quest-Slowmo",
+  "url": "https://github.com/Akumi-xu/MHGU-Quest-Slowmo",
+  "autor": "Akumi-xu",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795237200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Cámara lenta y cámara de cazador al completar misión.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Quest-Slowmo",
+    "med": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Quest-Slowmo"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-145",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MHGU-Bow-Spread",
+  "url": "https://github.com/Akumi-xu/MHGU-Bow-Spread",
+  "autor": "Akumi-xu",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795323600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Ajusta los ángulos del disparo disperso del arco por INI.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Bow-Spread",
+    "med": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Bow-Spread"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-146",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "zh",
+  "nombre": "MHGU-No-Area-Move",
+  "url": "https://github.com/Akumi-xu/MHGU-No-Area-Move",
+  "autor": "Akumi-xu",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1794805200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Elimina el cambio de zona en los bordes del mapa.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-No-Area-Move",
+    "med": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-No-Area-Move"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-147",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "zh",
+  "nombre": "MHGU-Monster-Hide",
+  "url": "https://github.com/Akumi-xu/MHGU-Monster-Hide",
+  "autor": "Akumi-xu",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1794805200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Muestra u oculta monstruos.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Monster-Hide",
+    "med": "https://opengraph.githubassets.com/1/Akumi-xu/MHGU-Monster-Hide"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-148",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MHGU-Recomp-QoL",
+  "url": "https://github.com/Blsilvery/MHGU-Recomp-QoL",
+  "autor": "Blsilvery",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795928400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Plugin Forge de calidad de vida para la recomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Blsilvery/MHGU-Recomp-QoL",
+    "med": "https://opengraph.githubassets.com/1/Blsilvery/MHGU-Recomp-QoL"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-149",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "mhgurecomp-hud-speed",
+  "url": "https://github.com/SDShepard/mhgurecomp-hud-speed",
+  "autor": "SDShepard",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1793163600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Acelera las animaciones del HUD y el ciclo de iconos de buffs.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/SDShepard/mhgurecomp-hud-speed",
+    "med": "https://opengraph.githubassets.com/1/SDShepard/mhgurecomp-hud-speed"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-150",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "mhgurecomp-deviant-music",
+  "url": "https://github.com/SDShepard/mhgurecomp-deviant-music",
+  "autor": "SDShepard",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1793163600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Música del monstruo base para las variantes desviadas.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/SDShepard/mhgurecomp-deviant-music",
+    "med": "https://opengraph.githubassets.com/1/SDShepard/mhgurecomp-deviant-music"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-151",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "zh",
+  "nombre": "MHGU-Hunter-Effect-Timers",
+  "url": "https://github.com/tsubami8/MHGU-Hunter-Effect-Timers",
+  "autor": "tsubami8",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795928400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "HUD con temporizadores de buffs y estados del cazador.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/tsubami8/MHGU-Hunter-Effect-Timers",
+    "med": "https://opengraph.githubassets.com/1/tsubami8/MHGU-Hunter-Effect-Timers"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-152",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en/zh",
+  "nombre": "Native-Transmog",
+  "url": "https://github.com/tsubami8/Native-Transmog",
+  "autor": "tsubami8",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795755600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Transmog de armaduras desde el menú nativo.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en/zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/tsubami8/Native-Transmog",
+    "med": "https://opengraph.githubassets.com/1/tsubami8/Native-Transmog"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-153",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en",
+  "nombre": "MHGU-Encyclopedia-Plugin",
+  "url": "https://github.com/MEKCCK/MHGU-Encyclopedia-Plugin",
+  "autor": "MEKCCK",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795842000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Enciclopedia de MHGU dentro del juego como plugin Forge.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/MEKCCK/MHGU-Encyclopedia-Plugin",
+    "med": "https://opengraph.githubassets.com/1/MEKCCK/MHGU-Encyclopedia-Plugin"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-154",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU-Link",
+  "url": "https://github.com/MEKCCK/MHGU-Link",
+  "autor": "MEKCCK",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1796014800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Fork de 3DS-Link para salas cruzadas MHXX↔MHGU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/MEKCCK/MHGU-Link",
+    "med": "https://opengraph.githubassets.com/1/MEKCCK/MHGU-Link"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-155",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "MHGU-Recomp-A-try-at-hunter-npcs",
+  "url": "https://github.com/Emyya/MHGU-Recomp-A-try-at-hunter-npcs",
+  "autor": "Emyya",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1795582800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Intento de cazadores controlados por IA.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Emyya/MHGU-Recomp-A-try-at-hunter-npcs",
+    "med": "https://opengraph.githubassets.com/1/Emyya/MHGU-Recomp-A-try-at-hunter-npcs"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-156",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "MHGU-Recomp-ThorCompanion",
+  "url": "https://github.com/yurushia/MHGU-Recomp-ThorCompanion",
+  "autor": "yurushia",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1794805200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Compañero para la recomp (sin descripción).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/yurushia/MHGU-Recomp-ThorCompanion",
+    "med": "https://opengraph.githubassets.com/1/yurushia/MHGU-Recomp-ThorCompanion"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-157",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "en/zh",
+  "nombre": "MHGU-Replay-Recorder",
+  "url": "https://github.com/CDD0321/MHGU-Replay-Recorder",
+  "autor": "CDD0321",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1795410000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Graba cacerías y las reproduce con cámara libre.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en/zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/CDD0321/MHGU-Replay-Recorder",
+    "med": "https://opengraph.githubassets.com/1/CDD0321/MHGU-Replay-Recorder"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-158",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "MHGURecomp_Bow_Rebalance",
+  "url": "https://github.com/NytsuProject/MHGURecomp_Bow_Rebalance",
+  "autor": "NytsuProject",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1795669200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Rebalanceo del arco para la recomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/NytsuProject/MHGURecomp_Bow_Rebalance",
+    "med": "https://opengraph.githubassets.com/1/NytsuProject/MHGURecomp_Bow_Rebalance"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-159",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "MHGU_ElemetalBow",
+  "url": "https://github.com/NytsuProject/MHGU_ElemetalBow",
+  "autor": "NytsuProject",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1795928400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Mod de arco elemental (sin descripción).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/NytsuProject/MHGU_ElemetalBow",
+    "med": "https://opengraph.githubassets.com/1/NytsuProject/MHGU_ElemetalBow"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-160",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Parche",
+  "idioma": "zh",
+  "nombre": "MHGU-Character-Render-Fix",
+  "url": "https://github.com/Daozaa/MHGU-Character-Render-Fix",
+  "autor": "Daozaa",
+  "autor_url": "",
+  "categoria": "Parche",
+  "creado": null,
+  "modificado": 1796101200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Corrige el render de personajes y recupera las sombras en la recomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Daozaa/MHGU-Character-Render-Fix",
+    "med": "https://opengraph.githubassets.com/1/Daozaa/MHGU-Character-Render-Fix"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-161",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "MHGU-Anime-Toon",
+  "url": "https://github.com/Daozaa/MHGU-Anime-Toon",
+  "autor": "Daozaa",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1796014800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Iluminación toon ajustable para Relink y Recomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Daozaa/MHGU-Anime-Toon",
+    "med": "https://opengraph.githubassets.com/1/Daozaa/MHGU-Anime-Toon"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-162",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "MHGU-lock-on",
+  "url": "https://github.com/Mahmudi50/MHGU-lock-on",
+  "autor": "Mahmudi50",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1796014800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Fijado de objetivo (sin descripción).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Mahmudi50/MHGU-lock-on",
+    "med": "https://opengraph.githubassets.com/1/Mahmudi50/MHGU-lock-on"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-163",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "MHGU-Guard-cancelling-mod",
+  "url": "https://github.com/Syruppmaxr/MHGU-Guard-cancelling-mod",
+  "autor": "Syruppmaxr",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1795842000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Mod de cancelación con guardia (en preparación).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Syruppmaxr/MHGU-Guard-cancelling-mod",
+    "med": "https://opengraph.githubassets.com/1/Syruppmaxr/MHGU-Guard-cancelling-mod"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-164",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "monnyan_aim",
+  "url": "https://github.com/devwian/monnyan_aim",
+  "autor": "devwian",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1796101200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Control del aterrizaje y recogida de recompensas en Meownster Hunters.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/devwian/monnyan_aim",
+    "med": "https://opengraph.githubassets.com/1/devwian/monnyan_aim"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-165",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "zh",
+  "nombre": "mhgu-attack-damage-display",
+  "url": "https://github.com/Lawrence-al/mhgu-attack-damage-display",
+  "autor": "Lawrence-al",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1792386000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Muestra el daño de los ataques (mod Forge).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Lawrence-al/mhgu-attack-damage-display",
+    "med": "https://opengraph.githubassets.com/1/Lawrence-al/mhgu-attack-damage-display"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-166",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Plugin",
+  "idioma": "zh",
+  "nombre": "mhgu-target-health-display",
+  "url": "https://github.com/Lawrence-al/mhgu-target-health-display",
+  "autor": "Lawrence-al",
+  "autor_url": "",
+  "categoria": "Plugin",
+  "creado": null,
+  "modificado": 1792386000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Muestra la vida del objetivo (mod Forge).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Lawrence-al/mhgu-target-health-display",
+    "med": "https://opengraph.githubassets.com/1/Lawrence-al/mhgu-target-health-display"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-167",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU-MHXX-HP-Overlay-For-Switch-Emulator",
+  "url": "https://github.com/Alexander-Lancellott/MHGU-MHXX-HP-Overlay-For-Switch-Emulator",
+  "autor": "Alexander-Lancellott",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1763269200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Overlay de PV en Python para MHGU/MHXX en emulador.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Alexander-Lancellott/MHGU-MHXX-HP-Overlay-For-Switch-Emulator",
+    "med": "https://opengraph.githubassets.com/1/Alexander-Lancellott/MHGU-MHXX-HP-Overlay-For-Switch-Emulator"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-168",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU-MHXX-Save-Converter-Script",
+  "url": "https://github.com/Alexander-Lancellott/MHGU-MHXX-Save-Converter-Script",
+  "autor": "Alexander-Lancellott",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1731214800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Convierte partidas entre Switch y 3DS.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Alexander-Lancellott/MHGU-MHXX-Save-Converter-Script",
+    "med": "https://opengraph.githubassets.com/1/Alexander-Lancellott/MHGU-MHXX-Save-Converter-Script"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-169",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU-Overlay",
+  "url": "https://github.com/Ohhvalvaa/MHGU-Overlay",
+  "autor": "Ohhvalvaa",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1794114000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "HUD con vida, debilidades y daño del grupo en la recomp.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Ohhvalvaa/MHGU-Overlay",
+    "med": "https://opengraph.githubassets.com/1/Ohhvalvaa/MHGU-Overlay"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-170",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "mhgu-overlay (Tesla)",
+  "url": "https://github.com/jinghaihan/mhgu-overlay",
+  "autor": "jinghaihan",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1792040400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Overlay Tesla con información de monstruos y daño para Switch.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/jinghaihan/mhgu-overlay",
+    "med": "https://opengraph.githubassets.com/1/jinghaihan/mhgu-overlay"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-171",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU-Monster-Info-Overlay",
+  "url": "https://github.com/minazuki19/MHGU-Monster-Info-Overlay",
+  "autor": "minazuki19",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1752296400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Overlay Tesla con los PV de monstruos en Switch 1.4.0.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/minazuki19/MHGU-Monster-Info-Overlay",
+    "med": "https://opengraph.githubassets.com/1/minazuki19/MHGU-Monster-Info-Overlay"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-172",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "zh/en",
+  "nombre": "Eden-MHGU-Damage-Overlay",
+  "url": "https://github.com/Zh-AC/Eden-MHGU-Damage-Overlay",
+  "autor": "Zh-AC",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1786683600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Números de daño flotantes para MHGU en el emulador Eden.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh/en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Zh-AC/Eden-MHGU-Damage-Overlay",
+    "med": "https://opengraph.githubassets.com/1/Zh-AC/Eden-MHGU-Damage-Overlay"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-173",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "zh/en",
+  "nombre": "Eden-MHGU-Damage-Overlay-V2",
+  "url": "https://github.com/Zh-AC/Eden-MHGU-Damage-Overlay-V2",
+  "autor": "Zh-AC",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1790226000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Versión 2 del overlay de daño para Eden.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh/en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Zh-AC/Eden-MHGU-Damage-Overlay-V2",
+    "med": "https://opengraph.githubassets.com/1/Zh-AC/Eden-MHGU-Damage-Overlay-V2"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-174",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "mhgu-hp-overlay",
+  "url": "https://github.com/Asongguo/mhgu-hp-overlay",
+  "autor": "Asongguo",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1793509200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Overlay de PV de monstruos.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Asongguo/mhgu-hp-overlay",
+    "med": "https://opengraph.githubassets.com/1/Asongguo/mhgu-hp-overlay"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-175",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "mhxx-attack-damage-display",
+  "url": "https://github.com/DogWY/mhxx-attack-damage-display",
+  "autor": "DogWY",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1795496400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Números de daño en MHGU para Switch (probado con Astris).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/DogWY/mhxx-attack-damage-display",
+    "med": "https://opengraph.githubassets.com/1/DogWY/mhxx-attack-damage-display"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-176",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "mhxx-sharpness-gauge",
+  "url": "https://github.com/DogWY/mhxx-sharpness-gauge",
+  "autor": "DogWY",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1795582800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Barra de filo alternativa (sin descripción).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/DogWY/mhxx-sharpness-gauge",
+    "med": "https://opengraph.githubassets.com/1/DogWY/mhxx-sharpness-gauge"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-177",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "mhxx-xbox-button-prompts",
+  "url": "https://github.com/DogWY/mhxx-xbox-button-prompts",
+  "autor": "DogWY",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1795582800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Iconos de botones de Xbox (sin descripción).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/DogWY/mhxx-xbox-button-prompts",
+    "med": "https://opengraph.githubassets.com/1/DogWY/mhxx-xbox-button-prompts"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-178",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "mhxx-hunter-silhouette",
+  "url": "https://github.com/DogWY/mhxx-hunter-silhouette",
+  "autor": "DogWY",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1795669200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Silueta del cazador (sin descripción).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/DogWY/mhxx-hunter-silhouette",
+    "med": "https://opengraph.githubassets.com/1/DogWY/mhxx-hunter-silhouette"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-179",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "mhdn",
+  "url": "https://github.com/Ezrgan/mhdn",
+  "autor": "Ezrgan",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1795237200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Overlay en Rust de números de daño para MHXX en Azahar.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Ezrgan/mhdn",
+    "med": "https://opengraph.githubassets.com/1/Ezrgan/mhdn"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-180",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHXX-Damage-Overlay-Win",
+  "url": "https://github.com/GoEverLo/MHXX-Damage-Overlay-Win",
+  "autor": "GoEverLo",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1796014800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Overlay de daño para MHXX en Windows (sin descripción).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/GoEverLo/MHXX-Damage-Overlay-Win",
+    "med": "https://opengraph.githubassets.com/1/GoEverLo/MHXX-Damage-Overlay-Win"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-181",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "MHGUCope",
+  "url": "https://github.com/Aradi147/MHGUCope",
+  "autor": "Aradi147",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1635915600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Mod de rebalanceo \"Cope\" de MHGU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Aradi147/MHGUCope",
+    "med": "https://opengraph.githubassets.com/1/Aradi147/MHGUCope"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-182",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "MHXX-Copium-Mod",
+  "url": "https://github.com/MicroMacroMarco/MHXX-Copium-Mod",
+  "autor": "MicroMacroMarco",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1794891600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Versión ampliada del Cope Mod para MHXX.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/MicroMacroMarco/MHXX-Copium-Mod",
+    "med": "https://opengraph.githubassets.com/1/MicroMacroMarco/MHXX-Copium-Mod"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-183",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "MHGU-Difficulty-Mod",
+  "url": "https://github.com/Luckyguess-0/MHGU-Difficulty-Mod",
+  "autor": "Luckyguess-0",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1631509200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Cambia las estadísticas del jugador para endurecer las cacerías.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Luckyguess-0/MHGU-Difficulty-Mod",
+    "med": "https://opengraph.githubassets.com/1/Luckyguess-0/MHGU-Difficulty-Mod"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-184",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "MHGU-Lawn-Mower",
+  "url": "https://github.com/Luckyguess-0/MHGU-Lawn-Mower",
+  "autor": "Luckyguess-0",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1640667600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Quita la hierba de la zona 8 de Marismas para ganar FPS.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Luckyguess-0/MHGU-Lawn-Mower",
+    "med": "https://opengraph.githubassets.com/1/Luckyguess-0/MHGU-Lawn-Mower"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-185",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "MHGU-Dust-Buster",
+  "url": "https://github.com/Luckyguess-0/MHGU-Dust-Buster",
+  "autor": "Luckyguess-0",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1640667600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Elimina el polvo que levantan los felynes al excavar.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Luckyguess-0/MHGU-Dust-Buster",
+    "med": "https://opengraph.githubassets.com/1/Luckyguess-0/MHGU-Dust-Buster"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-186",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU-Texture-Tool",
+  "url": "https://github.com/Luckyguess-0/MHGU-Texture-Tool",
+  "autor": "Luckyguess-0",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1662872400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Reemplaza texturas dentro de archivos .arc.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Luckyguess-0/MHGU-Texture-Tool",
+    "med": "https://opengraph.githubassets.com/1/Luckyguess-0/MHGU-Texture-Tool"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-187",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU-Save-Tool",
+  "url": "https://github.com/Luckyguess-0/MHGU-Save-Tool",
+  "autor": "Luckyguess-0",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1631509200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Gestiona partidas y exporta talismanes.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Luckyguess-0/MHGU-Save-Tool",
+    "med": "https://opengraph.githubassets.com/1/Luckyguess-0/MHGU-Save-Tool"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-188",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "MHGU-Custom-Quest-Christmas-Test",
+  "url": "https://github.com/Luckyguess-0/MHGU-Custom-Quest-Christmas-Test",
+  "autor": "Luckyguess-0",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1671771600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Prueba de misión personalizada navideña.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Luckyguess-0/MHGU-Custom-Quest-Christmas-Test",
+    "med": "https://opengraph.githubassets.com/1/Luckyguess-0/MHGU-Custom-Quest-Christmas-Test"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-189",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "zh/en",
+  "nombre": "MHGU-CraftWheel",
+  "url": "https://github.com/NovemLaurant/MHGU-CraftWheel",
+  "autor": "NovemLaurant",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1795150800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Rueda de fabricación para PC, Eden, Switch y Android.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh/en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/NovemLaurant/MHGU-CraftWheel",
+    "med": "https://opengraph.githubassets.com/1/NovemLaurant/MHGU-CraftWheel"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-190",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Parche",
+  "idioma": "en",
+  "nombre": "MHGU-QOL-Cheats",
+  "url": "https://github.com/jM5557/MHGU-QOL-Cheats",
+  "autor": "jM5557",
+  "autor_url": "",
+  "categoria": "Parche",
+  "creado": null,
+  "modificado": 1793077200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Trucos de calidad de vida para MHGU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/jM5557/MHGU-QOL-Cheats",
+    "med": "https://opengraph.githubassets.com/1/jM5557/MHGU-QOL-Cheats"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-191",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "mhgu-mod-texture-editor",
+  "url": "https://github.com/jM5557/mhgu-mod-texture-editor",
+  "autor": "jM5557",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1793854800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Editor para mods de texturas.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/jM5557/mhgu-mod-texture-editor",
+    "med": "https://opengraph.githubassets.com/1/jM5557/mhgu-mod-texture-editor"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-192",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Parche",
+  "idioma": "en",
+  "nombre": "mhgu-hunters-eye",
+  "url": "https://github.com/noxargenta/mhgu-hunters-eye",
+  "autor": "noxargenta",
+  "autor_url": "",
+  "categoria": "Parche",
+  "creado": null,
+  "modificado": 1794027600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Parche ExeFS experimental de marcadores de mapa para Yuzu.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/noxargenta/mhgu-hunters-eye",
+    "med": "https://opengraph.githubassets.com/1/noxargenta/mhgu-hunters-eye"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-193",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "HD-Pixel-Pack-Converter",
+  "url": "https://github.com/theyloveslay/HD-Pixel-Pack-Converter",
+  "autor": "theyloveslay",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1793682000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Adapta el HD Pixel Pack de MHGU a MHXX Switch y añade un parche al inglés.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/theyloveslay/HD-Pixel-Pack-Converter",
+    "med": "https://opengraph.githubassets.com/1/theyloveslay/HD-Pixel-Pack-Converter"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-194",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "Hand_Modkit",
+  "url": "https://github.com/RTHKKona/Hand_Modkit",
+  "autor": "RTHKKona",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1743829200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Herramienta multiuso para modding de MHGU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/RTHKKona/Hand_Modkit",
+    "med": "https://opengraph.githubassets.com/1/RTHKKona/Hand_Modkit"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-195",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "SaladSoftware",
+  "url": "https://github.com/RTHKKona/SaladSoftware",
+  "autor": "RTHKKona",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1763787600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Manejador en Python de archivos .arc de MT Framework.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/RTHKKona/SaladSoftware",
+    "med": "https://opengraph.githubassets.com/1/RTHKKona/SaladSoftware"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-196",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "SoupTextures",
+  "url": "https://github.com/RTHKKona/SoupTextures",
+  "autor": "RTHKKona",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1761368400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Conversor de texturas .TEX solo para MHGU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/RTHKKona/SoupTextures",
+    "med": "https://opengraph.githubassets.com/1/RTHKKona/SoupTextures"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-197",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MT_Framework_Tools",
+  "url": "https://github.com/Daozaa/MT_Framework_Tools",
+  "autor": "Daozaa",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1795755600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Plugin de Blender para arc/mod/mrl/tex/ctc/xfs/ccl.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Daozaa/MT_Framework_Tools",
+    "med": "https://opengraph.githubassets.com/1/Daozaa/MT_Framework_Tools"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-198",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU_Workshop",
+  "url": "https://github.com/Daozaa/MHGU_Workshop",
+  "autor": "Daozaa",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1795755600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Editor de arc/mrl/tex con tkinter.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Daozaa/MHGU_Workshop",
+    "med": "https://opengraph.githubassets.com/1/Daozaa/MHGU_Workshop"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-199",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU-blenderImporter",
+  "url": "https://github.com/DemonDrugd/MHGU-blenderImporter",
+  "autor": "DemonDrugd",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1792213200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Addon de Blender para importar .mod y .lmt.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/DemonDrugd/MHGU-blenderImporter",
+    "med": "https://opengraph.githubassets.com/1/DemonDrugd/MHGU-blenderImporter"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-200",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MT_Framework_CrossPlat",
+  "url": "https://github.com/yssazsj/MT_Framework_CrossPlat",
+  "autor": "yssazsj",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1784264400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Addon de Blender que importa y exporta .mod de MH3G/4G/XX/GU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/yssazsj/MT_Framework_CrossPlat",
+    "med": "https://opengraph.githubassets.com/1/yssazsj/MT_Framework_CrossPlat"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-201",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MH-Tools-and-Scripts",
+  "url": "https://github.com/Silvris/MH-Tools-and-Scripts",
+  "autor": "Silvris",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1716613200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Scripts para archivos de la saga desde MH1 hasta GU y Frontier.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Silvris/MH-Tools-and-Scripts",
+    "med": "https://opengraph.githubassets.com/1/Silvris/MH-Tools-and-Scripts"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-202",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU-Binary-Templates",
+  "url": "https://github.com/CrimsonMiralis/MHGU-Binary-Templates",
+  "autor": "CrimsonMiralis",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1645333200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Plantillas binarias para editar archivos de MHXX y GU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/CrimsonMiralis/MHGU-Binary-Templates",
+    "med": "https://opengraph.githubassets.com/1/CrimsonMiralis/MHGU-Binary-Templates"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-203",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "gmd",
+  "url": "https://github.com/beeequeue/gmd",
+  "autor": "beeequeue",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1796101200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Librería para leer y escribir archivos de texto GMD de MT Framework.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/beeequeue/gmd",
+    "med": "https://opengraph.githubassets.com/1/beeequeue/gmd"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-204",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "mhgu-weapon-transmog-tool",
+  "url": "https://github.com/FeckNeck/mhgu-weapon-transmog-tool",
+  "autor": "FeckNeck",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1745989200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Herramienta de transmog de armas para Yuzu/Ryujinx.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/FeckNeck/mhgu-weapon-transmog-tool",
+    "med": "https://opengraph.githubassets.com/1/FeckNeck/mhgu-weapon-transmog-tool"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-205",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "mhgu-skin-tool",
+  "url": "https://github.com/bkotit5-cmd/mhgu-skin-tool",
+  "autor": "bkotit5-cmd",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1795842000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Herramienta de skins (sin descripción).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/bkotit5-cmd/mhgu-skin-tool",
+    "med": "https://opengraph.githubassets.com/1/bkotit5-cmd/mhgu-skin-tool"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-206",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MH-blockbench-assets",
+  "url": "https://github.com/BaiTian6641/MH-blockbench-assets",
+  "autor": "BaiTian6641",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1795842000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Assets de Blockbench de MHGU, MHWI, MHRS y Wilds.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/BaiTian6641/MH-blockbench-assets",
+    "med": "https://opengraph.githubassets.com/1/BaiTian6641/MH-blockbench-assets"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-207",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU (RE notes)",
+  "url": "https://github.com/Twelve-eight/MHGU",
+  "autor": "Twelve-eight",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1796101200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Notas de ingeniería inversa, formato de guardado y parches de MHGU 1.4.0.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Twelve-eight/MHGU",
+    "med": "https://opengraph.githubassets.com/1/Twelve-eight/MHGU"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-208",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Proyecto",
+  "idioma": "en",
+  "nombre": "mhgu-decomp",
+  "url": "https://github.com/Mamotromico/mhgu-decomp",
+  "autor": "Mamotromico",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": 1795496400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Proyecto de descompilación de MHGU en fase inicial.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Mamotromico/mhgu-decomp",
+    "med": "https://opengraph.githubassets.com/1/Mamotromico/mhgu-decomp"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-209",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Proyecto",
+  "idioma": "en",
+  "nombre": "MHGU-AI",
+  "url": "https://github.com/DuckfeetDuck/MHGU-AI",
+  "autor": "DuckfeetDuck",
+  "autor_url": "",
+  "categoria": "Proyecto",
+  "creado": null,
+  "modificado": 1789275600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Intento de descifrar la IA de los monstruos.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/DuckfeetDuck/MHGU-AI",
+    "med": "https://opengraph.githubassets.com/1/DuckfeetDuck/MHGU-AI"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-210",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "zh",
+  "nombre": "mhgu-table-chs",
+  "url": "https://github.com/makanglei1994/mhgu-table-chs",
+  "autor": "makanglei1994",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1718514000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Texto del juego en chino simplificado desempaquetado.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/makanglei1994/mhgu-table-chs",
+    "med": "https://opengraph.githubassets.com/1/makanglei1994/mhgu-table-chs"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-211",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU-Save-editor",
+  "url": "https://github.com/Scrimas/MHGU-Save-editor",
+  "autor": "Scrimas",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1795928400,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Editor de guardado para Switch/Ryujinx en Linux, Windows y Android.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Scrimas/MHGU-Save-editor",
+    "med": "https://opengraph.githubassets.com/1/Scrimas/MHGU-Save-editor"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-212",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU-TOOLBOX",
+  "url": "https://github.com/jvrs-0/MHGU-TOOLBOX",
+  "autor": "jvrs-0",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1795669200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Editor de guardado web y base de datos de MHGU/MHXX.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/jvrs-0/MHGU-TOOLBOX",
+    "med": "https://opengraph.githubassets.com/1/jvrs-0/MHGU-TOOLBOX"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-213",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "Cotto-MHGU-Editor",
+  "url": "https://github.com/Gicotto/Cotto-MHGU-Editor",
+  "autor": "Gicotto",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1784091600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Editor de guardado en Rust/TypeScript.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Gicotto/Cotto-MHGU-Editor",
+    "med": "https://opengraph.githubassets.com/1/Gicotto/Cotto-MHGU-Editor"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-214",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU-Ultimate-Save-Patcher",
+  "url": "https://github.com/ballzerballz/MHGU-Ultimate-Save-Patcher",
+  "autor": "ballzerballz",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1789534800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Parcheador de guardado como homebrew de Switch.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/ballzerballz/MHGU-Ultimate-Save-Patcher",
+    "med": "https://opengraph.githubassets.com/1/ballzerballz/MHGU-Ultimate-Save-Patcher"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-215",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "ZaveManagerXX-GU",
+  "url": "https://github.com/Jesuito241/ZaveManagerXX-GU",
+  "autor": "Jesuito241",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1796101200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Pasa partidas de MHXX a GU o añade el DLC de felynes.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Jesuito241/ZaveManagerXX-GU",
+    "med": "https://opengraph.githubassets.com/1/Jesuito241/ZaveManagerXX-GU"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-216",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGU-Merge-Tool",
+  "url": "https://github.com/Liolaeus/MHGU-Merge-Tool",
+  "autor": "Liolaeus",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1780462800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Une personajes de varios archivos de guardado.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Liolaeus/MHGU-Merge-Tool",
+    "med": "https://opengraph.githubassets.com/1/Liolaeus/MHGU-Merge-Tool"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-217",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "mhgu-switch-save-data-editor-go",
+  "url": "https://github.com/nurulhuda-git/mhgu-switch-save-data-editor-go",
+  "autor": "nurulhuda-git",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1770526800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Editor de guardado en línea de comandos (en desarrollo) para MHXX Switch/3DS.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/nurulhuda-git/mhgu-switch-save-data-editor-go",
+    "med": "https://opengraph.githubassets.com/1/nurulhuda-git/mhgu-switch-save-data-editor-go"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-218",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "mhgu-xx-se",
+  "url": "https://github.com/AlexQFMM2/mhgu-xx-se",
+  "autor": "AlexQFMM2",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1788498000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Editor de guardado de MHGU/XX (sin descripción).",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/AlexQFMM2/mhgu-xx-se",
+    "med": "https://opengraph.githubassets.com/1/AlexQFMM2/mhgu-xx-se"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-219",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "mhxx-save-editor-for-mac",
+  "url": "https://github.com/fankimm/mhxx-save-editor-for-mac",
+  "autor": "fankimm",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1784178000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Editor de guardado nativo para macOS de MHXX 3DS.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/fankimm/mhxx-save-editor-for-mac",
+    "med": "https://opengraph.githubassets.com/1/fankimm/mhxx-save-editor-for-mac"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-220",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "mhxx-dlc-adder",
+  "url": "https://github.com/BlindingDark/mhxx-dlc-adder",
+  "autor": "BlindingDark",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1793509200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Añade misiones DLC traducidas y felynes especiales a partidas de MHXX.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/BlindingDark/mhxx-dlc-adder",
+    "med": "https://opengraph.githubassets.com/1/BlindingDark/mhxx-dlc-adder"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-221",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHX-Gen-Save-Manager",
+  "url": "https://github.com/WillTheHunter/MHX-Gen-Save-Manager",
+  "autor": "WillTheHunter",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1783746000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Gestor de guardados basado en el MHXX Save Manager.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/WillTheHunter/MHX-Gen-Save-Manager",
+    "med": "https://opengraph.githubassets.com/1/WillTheHunter/MHX-Gen-Save-Manager"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-222",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "mhgu-quest-editor",
+  "url": "https://github.com/klark231/mhgu-quest-editor",
+  "autor": "klark231",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1794286800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Editor de misiones de MHGU para Android.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/klark231/mhgu-quest-editor",
+    "med": "https://opengraph.githubassets.com/1/klark231/mhgu-quest-editor"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-223",
+  "tipo": "Externo",
+  "fuente": "GitLab",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "MHGURandom",
+  "url": "https://gitlab.com/amazingsora/MHGURandom",
+  "autor": "amazingsora",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1613538000,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Aleatorizador para MHGU (sin descripción; también en GitHub).",
+  "texto": "",
+  "tags": [
+   "GitLab",
+   "en"
+  ],
+  "imagenes": [],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-224",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "zh",
+  "nombre": "MHXX-GU-Gateway",
+  "url": "https://github.com/caaaaaaaaaaaat/MHXX-GU-Gateway",
+  "autor": "caaaaaaaaaaaat",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1795323600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Pasarela para jugar online entre MHXX de 3DS y MHGU de Switch.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/caaaaaaaaaaaat/MHXX-GU-Gateway",
+    "med": "https://opengraph.githubassets.com/1/caaaaaaaaaaaat/MHXX-GU-Gateway"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-225",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "zh",
+  "nombre": "mhg-gateway-admin",
+  "url": "https://github.com/caaaaaaaaaaaat/mhg-gateway-admin",
+  "autor": "caaaaaaaaaaaat",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1795323600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Consola de administración de la pasarela MHXX/MHGU.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "zh"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/caaaaaaaaaaaat/mhg-gateway-admin",
+    "med": "https://opengraph.githubassets.com/1/caaaaaaaaaaaat/mhg-gateway-admin"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-226",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "monster-hunter-xx (Pretendo)",
+  "url": "https://github.com/PretendoNetwork/monster-hunter-xx",
+  "autor": "PretendoNetwork",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1784437200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Servidor de reemplazo para MHXX de 3DS.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/PretendoNetwork/monster-hunter-xx",
+    "med": "https://opengraph.githubassets.com/1/PretendoNetwork/monster-hunter-xx"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-227",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "monster-hunter-generations-ultimate (NEX)",
+  "url": "https://github.com/CollectingW/monster-hunter-generations-ultimate",
+  "autor": "CollectingW",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1789534800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Servidor NEX de MHGU sobre NextendoNetwork.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/CollectingW/monster-hunter-generations-ultimate",
+    "med": "https://opengraph.githubassets.com/1/CollectingW/monster-hunter-generations-ultimate"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-228",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "en",
+  "nombre": "mhgu-rng-app",
+  "url": "https://github.com/jasmithc/mhgu-rng-app",
+  "autor": "jasmithc",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1795755600,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "App para hacer RNG snipe de talismanes, port de mhxx-rng.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/jasmithc/mhgu-rng-app",
+    "med": "https://opengraph.githubassets.com/1/jasmithc/mhgu-rng-app"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-229",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Herramienta",
+  "idioma": "ja",
+  "nombre": "mhxx-rng",
+  "url": "https://github.com/apmnnn/mhxx-rng",
+  "autor": "apmnnn",
+  "autor_url": "",
+  "categoria": "Herramienta",
+  "creado": null,
+  "modificado": 1776574800,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Herramienta original de RNG de talismanes de MHXX.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "ja"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/apmnnn/mhxx-rng",
+    "med": "https://opengraph.githubassets.com/1/apmnnn/mhxx-rng"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ },
+ {
+  "id": "ext-230",
+  "tipo": "Externo",
+  "fuente": "GitHub",
+  "subtipo": "Mod",
+  "idioma": "en",
+  "nombre": "mh-ultimate-collection",
+  "url": "https://github.com/Cheeenxiii/mh-ultimate-collection",
+  "autor": "Cheeenxiii",
+  "autor_url": "",
+  "categoria": "Mod",
+  "creado": null,
+  "modificado": 1795669200,
+  "version": "",
+  "likes": 0,
+  "vistas": 0,
+  "descargas": 0,
+  "obsoleto": false,
+  "destacado": false,
+  "resumen": "Lleva monstruos y mapas de 3U y GU al port PC de MH4U.",
+  "texto": "",
+  "tags": [
+   "GitHub",
+   "en"
+  ],
+  "imagenes": [
+   {
+    "full": "https://opengraph.githubassets.com/1/Cheeenxiii/mh-ultimate-collection",
+    "med": "https://opengraph.githubassets.com/1/Cheeenxiii/mh-ultimate-collection"
+   }
+  ],
+  "archivos": [],
+  "requisitos": [],
+  "nota": "repositorios_codigo.md"
+ }
+]
